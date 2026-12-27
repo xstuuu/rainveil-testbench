@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="鬃毛旅报 案件调查 雨夜档案室">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b09"/>
+      <stop offset="0.48" stop-color="#0d1711"/>
+      <stop offset="1" stop-color="#24190f"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.72" cy="0.34" r="0.52">
+      <stop offset="0" stop-color="#dca553" stop-opacity="0.38"/>
+      <stop offset="0.5" stop-color="#a06d33" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#0a120e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="caseGlow" cx="0.24" cy="0.68" r="0.4">
+      <stop offset="0" stop-color="#3a6c5a" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#07100c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="paperGrain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#ead5a8" opacity="0.08"/>
+      <circle cx="5" cy="4" r="0.45" fill="#e8c789" opacity="0.06"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#lamp)"/>
+  <rect width="1600" height="900" fill="url(#caseGlow)"/>
+
+  <!-- rainy windows and light shafts -->
+  <g opacity="0.42">
+    <polygon points="1060,0 1240,0 1120,900 900,900" fill="#d9ab61" opacity="0.07"/>
+    <polygon points="1310,0 1435,0 1335,900 1180,900" fill="#e2ba73" opacity="0.055"/>
+    <g stroke="#d4c5a2" stroke-width="1" opacity="0.16">
+      <line x1="1120" y1="0" x2="1000" y2="900"/>
+      <line x1="1150" y1="0" x2="1030" y2="900"/>
+      <line x1="1360" y1="0" x2="1260" y2="900"/>
+      <line x1="1390" y1="0" x2="1290" y2="900"/>
+    </g>
+  </g>
+
+  <!-- case-file board: folder tabs and pinned evidence sheets -->
+  <g>
+    <polygon points="-40,578 420,492 566,900 -40,900" fill="#0a120e" opacity="0.78"/>
+    <polygon points="-40,578 420,492 446,560 -22,650" fill="#b78a4d" opacity="0.14"/>
+    <g transform="rotate(-7 230 690)" opacity="0.8">
+      <rect x="78" y="580" width="242" height="246" fill="#111b15" stroke="#a9834d" stroke-opacity="0.32"/>
+      <rect x="98" y="603" width="88" height="8" fill="#c49a5e" opacity="0.35"/>
+      <g fill="#c7b797" opacity="0.16">
+        <rect x="98" y="631" width="188" height="3"/><rect x="98" y="647" width="152" height="3"/>
+        <rect x="98" y="663" width="174" height="3"/><rect x="98" y="695" width="118" height="3"/>
+        <rect x="98" y="711" width="160" height="3"/>
+      </g>
+      <circle cx="288" cy="606" r="8" fill="#d9a353" opacity="0.55"/>
+    </g>
+    <g transform="rotate(8 360 665)" opacity="0.52">
+      <rect x="292" y="553" width="154" height="192" fill="#15211a" stroke="#b18b55" stroke-opacity="0.25"/>
+      <g fill="#d0bb92" opacity="0.16">
+        <rect x="310" y="578" width="112" height="3"/><rect x="310" y="594" width="86" height="3"/>
+        <rect x="310" y="610" width="104" height="3"/><rect x="310" y="642" width="68" height="3"/>
+      </g>
+      <circle cx="436" cy="564" r="5" fill="#d9a353" opacity="0.6"/>
+    </g>
+  </g>
+
+  <!-- magnifying lens / clockwork arcs on the case board -->
+  <g fill="none" stroke="#d5a45e" opacity="0.23">
+    <circle cx="1138" cy="365" r="238" stroke-width="2"/>
+    <circle cx="1138" cy="365" r="274" stroke-width="1" stroke-dasharray="3 15"/>
+    <circle cx="1138" cy="365" r="306" stroke-width="1" opacity="0.55"/>
+    <path d="M1138 91 A274 274 0 0 1 1408 280" stroke="#e6c58a" stroke-width="3" opacity="0.65"/>
+    <path d="M876 480 A274 274 0 0 0 1005 596" stroke="#79a791" stroke-width="2" opacity="0.5"/>
+  </g>
+  <g stroke="#d5a45e" opacity="0.15" fill="none">
+    <circle cx="1138" cy="365" r="126"/><circle cx="1138" cy="365" r="70"/>
+    <path d="M1138 220 V365 L1244 430"/>
+  </g>
+
+  <!-- hanging report number tabs (no legible digits; abstract marks) -->
+  <g transform="translate(1420 95) rotate(5)">
+    <rect x="0" y="0" width="92" height="30" fill="#0d1510" stroke="#bd9559" stroke-opacity="0.28"/>
+    <rect x="12" y="12" width="42" height="4" fill="#cfa76c" opacity="0.32"/>
+    <rect x="64" y="12" width="16" height="4" fill="#8d9d8e" opacity="0.32"/>
+  </g>
+
+  <!-- foreground rain and vignette -->
+  <g stroke="#dfe9e2" stroke-width="1" opacity="0.08">
+    <line x1="88" y1="42" x2="34" y2="218"/><line x1="486" y1="70" x2="430" y2="258"/>
+    <line x1="840" y1="24" x2="780" y2="216"/><line x1="1236" y1="48" x2="1174" y2="240"/>
+    <line x1="1512" y1="80" x2="1460" y2="246"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#paperGrain)"/>
+  <rect width="1600" height="900" fill="none" stroke="#050908" stroke-width="120" opacity="0.55" filter="url(#soft)"/>
+</svg>

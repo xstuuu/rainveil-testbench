@@ -2,18 +2,24 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#101614" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta
       name="description"
       content="重返未来：1999 风格的同人离线战斗、角色贴图与音频测试台"
     />
     <title>雨幕观测所 · 1999 同人测试台</title>
-    <script type="module" crossorigin src="./assets/index-C-_4HNbM.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BKPEtQBz.css">
+    <style>html,body{background:#000;width:100%;height:100%;margin:0;padding:0;overflow:hidden}#fit-stage{transform-origin:0 0;background:#000;border:0;width:1920px;height:1080px;display:block;position:fixed;top:0;left:0}#fit-rotate-hint{z-index:2147483647;color:#f1e6c9;text-align:center;background:radial-gradient(circle at 50% 35%,#26362e,#080d0b 72%);flex-direction:column;justify-content:center;align-items:center;gap:14px;font-family:Georgia,Noto Serif SC,SimSun,serif;display:none;position:fixed;inset:0}#fit-rotate-hint .glyph{color:#f0cc8f;border:1px solid #b88e57;border-radius:50%;place-items:center;width:92px;height:92px;font-size:58px;line-height:1;display:grid;box-shadow:0 0 0 8px #b88e5714,0 0 34px #dca05a2e}#fit-rotate-hint strong{letter-spacing:.09em;font-size:25px;font-weight:600}#fit-rotate-hint small{color:#b9ad93;font-size:12px;line-height:1.7}@media (orientation:portrait) and (max-width:900px){#fit-rotate-hint{display:flex}}</style>
+    <script type="module" crossorigin src="./assets/index-CsAz8vaf.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BonPLR5H.js">
   </head>
   <body>
-    <div id="root"></div>
+    <iframe id="fit-stage" title="雨幕观测所游戏画面" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    <div id="fit-rotate-hint" role="status" aria-live="polite">
+      <span class="glyph" aria-hidden="true">↻</span>
+      <strong>请将手机横屏使用</strong>
+      <small>游戏画面会保持原比例完整显示，屏幕空余处以黑色填充</small>
+    </div>
   </body>
 </html>
