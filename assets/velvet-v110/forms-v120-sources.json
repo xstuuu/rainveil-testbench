@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "technique": "user supplied RGBA cut-outs; transparent margin trim only, no matting/recolor",
+  "files": [
+    {
+      "form": "orpheus",
+      "sourceSha256": "366ece16e76cc44bf4f91f7dc5ec6a4eddc9cd4fd9619091432f72d2f74447f0",
+      "sourceSize": [
+        1743,
+        2406
+      ],
+      "sourceMode": "RGBA WebP (user-supplied cut-out)",
+      "cropBox": [
+        180,
+        268,
+        1546,
+        2352
+      ],
+      "width": 1366,
+      "height": 2084
+    },
+    {
+      "form": "messiah",
+      "sourceSha256": "1eb5eed46a92ab4a90fede265351d6ed42a8bf3655da26e4d019d0163deab121",
+      "sourceSize": [
+        1743,
+        2406
+      ],
+      "sourceMode": "RGBA WebP (user-supplied cut-out)",
+      "cropBox": [
+        58,
+        58,
+        1546,
+        2352
+      ],
+      "width": 1488,
+      "height": 2294
+    },
+    {
+      "form": "thanatos",
+      "sourceSha256": "01d72b4d051bf58c9d6b6d86262ad417df2de7caf73601a8ac37533ce3075d3e",
+      "sourceSize": [
+        1743,
+        2406
+      ],
+      "sourceMode": "RGBA WebP (user-supplied cut-out)",
+      "cropBox": [
+        38,
+        247,
+        1710,
+        2352
+      ],
+      "width": 1672,
+      "height": 2105
+    }
+  ]
+}

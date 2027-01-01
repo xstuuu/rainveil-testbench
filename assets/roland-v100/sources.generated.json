@@ -1,0 +1,221 @@
+{
+  "version": "v1.00",
+  "note": "用户提供的 15 个原始附件（JPEG）及其像素忠实派生文件。全部由 tools/roland-v100-assets.py 生成；未使用 AI 生成图像。原始文件按附件上传顺序与 sha256 记录在 originals/ 中。",
+  "attachments": [
+    {
+      "index": 1,
+      "role": "portrait",
+      "description": "罗兰透明底全身立绘（223×600）",
+      "original": "assets/roland-v100/originals/225b15054c68da7a77738ee174ae5a98eaafe751369e2e4323cca757515799aa.jpg",
+      "sha256": "225b15054c68da7a77738ee174ae5a98eaafe751369e2e4323cca757515799aa",
+      "bytes": 9695,
+      "width": 223,
+      "height": 600,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/portrait.png",
+        "assets/characters/roland/illustration.webp"
+      ]
+    },
+    {
+      "index": 2,
+      "role": "chibi",
+      "description": "罗兰Q版小人（363×450）",
+      "original": "assets/roland-v100/originals/65868d242ad84353e8e13ed0b1afb2693c6e7a234245ed5d35bc5f136b468ea0.jpg",
+      "sha256": "65868d242ad84353e8e13ed0b1afb2693c6e7a234245ed5d35bc5f136b468ea0",
+      "bytes": 10373,
+      "width": 363,
+      "height": 450,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/chibi.png"
+      ]
+    },
+    {
+      "index": 3,
+      "role": "udimo",
+      "description": "发光王冠云纹徽记，用户指定为尤提姆（200×200）",
+      "original": "assets/roland-v100/originals/a9c5bc80812cb35c7996730b85d672cc0d015da3187920f40ae08cc40a2ea461.jpg",
+      "sha256": "a9c5bc80812cb35c7996730b85d672cc0d015da3187920f40ae08cc40a2ea461",
+      "bytes": 6205,
+      "width": 200,
+      "height": 200,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/udimo/roland.webp",
+        "assets/roland-v100/udimo-emblem.webp"
+      ]
+    },
+    {
+      "index": 4,
+      "role": "banner",
+      "description": "罗兰限定池封面（792×442）",
+      "original": "assets/roland-v100/originals/59e3143831a87c7dd69ff5b3b629dc9aeee77c9a47084d840b688054ed127d31.jpg",
+      "sha256": "59e3143831a87c7dd69ff5b3b629dc9aeee77c9a47084d840b688054ed127d31",
+      "bytes": 54301,
+      "width": 792,
+      "height": 442,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/roland-v100/banner-cover.webp",
+        "assets/characters/roland/background.jpg",
+        "assets/characters/roland/banner-cover.webp"
+      ]
+    },
+    {
+      "index": 5,
+      "role": "skill-1",
+      "description": "榉树工坊",
+      "original": "assets/roland-v100/originals/eb117719c9c0dba2ae47dc82d11ed785223948862f858eb308073dd5f872b3c2.jpg",
+      "sha256": "eb117719c9c0dba2ae47dc82d11ed785223948862f858eb308073dd5f872b3c2",
+      "bytes": 23419,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-1.png"
+      ]
+    },
+    {
+      "index": 6,
+      "role": "skill-2",
+      "description": "琅琊工坊",
+      "original": "assets/roland-v100/originals/d4eb0b4f32bade0e625ba1f71663cf723f45c1889a8742b04e2d144ed0a31d74.jpg",
+      "sha256": "d4eb0b4f32bade0e625ba1f71663cf723f45c1889a8742b04e2d144ed0a31d74",
+      "bytes": 22846,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-2.png"
+      ]
+    },
+    {
+      "index": 7,
+      "role": "skill-3",
+      "description": "老男孩工坊",
+      "original": "assets/roland-v100/originals/facdbdf0445df14eb1927622ed617815bff6adca342a5f7780d5ec5077ebb39b.jpg",
+      "sha256": "facdbdf0445df14eb1927622ed617815bff6adca342a5f7780d5ec5077ebb39b",
+      "bytes": 23013,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-3.png"
+      ]
+    },
+    {
+      "index": 8,
+      "role": "skill-4",
+      "description": "阿拉斯工坊",
+      "original": "assets/roland-v100/originals/e3f78a4cefc61c210a3e373b58bdf99384d978542886657efaf26960baf5aeb6.jpg",
+      "sha256": "e3f78a4cefc61c210a3e373b58bdf99384d978542886657efaf26960baf5aeb6",
+      "bytes": 23456,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-4.png"
+      ]
+    },
+    {
+      "index": 9,
+      "role": "skill-5",
+      "description": "墨工坊",
+      "original": "assets/roland-v100/originals/3cffb58904f64cd09fadf8c174b625263e6d61b68dd77742ede860532899fdd2.jpg",
+      "sha256": "3cffb58904f64cd09fadf8c174b625263e6d61b68dd77742ede860532899fdd2",
+      "bytes": 21111,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-5.png"
+      ]
+    },
+    {
+      "index": 10,
+      "role": "skill-6",
+      "description": "逻辑工作室",
+      "original": "assets/roland-v100/originals/d5483486045a7f2998396df252f263c9e7aed7d307ddad833a296212b062ff93.jpg",
+      "sha256": "d5483486045a7f2998396df252f263c9e7aed7d307ddad833a296212b062ff93",
+      "bytes": 20960,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-6.png"
+      ]
+    },
+    {
+      "index": 11,
+      "role": "skill-7",
+      "description": "杜兰达尔",
+      "original": "assets/roland-v100/originals/732f2c6fc84eecfa09d31d2f90fb31e2eecfead7b162b82b77f8c8ac0bd3f1c5.jpg",
+      "sha256": "732f2c6fc84eecfa09d31d2f90fb31e2eecfead7b162b82b77f8c8ac0bd3f1c5",
+      "bytes": 22525,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-7.png"
+      ]
+    },
+    {
+      "index": 12,
+      "role": "skill-8",
+      "description": "卡莉斯塔工作室",
+      "original": "assets/roland-v100/originals/f0e353d9d5005501893b5462ed794b0ab47ef6a9b16d97b8c8f79b56cc7ecc45.jpg",
+      "sha256": "f0e353d9d5005501893b5462ed794b0ab47ef6a9b16d97b8c8f79b56cc7ecc45",
+      "bytes": 25888,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-8.png"
+      ]
+    },
+    {
+      "index": 13,
+      "role": "skill-9",
+      "description": "轮盘重工",
+      "original": "assets/roland-v100/originals/8b91c157aef3085605c5239b475dae3759f357620495abb4a2a3f9f16a3e2632.jpg",
+      "sha256": "8b91c157aef3085605c5239b475dae3759f357620495abb4a2a3f9f16a3e2632",
+      "bytes": 20654,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-9.png"
+      ]
+    },
+    {
+      "index": 14,
+      "role": "skill-10",
+      "description": "Furioso（至终仪式卡面）",
+      "original": "assets/roland-v100/originals/7638020f361b67ef0c67aaca388f81af62c30b2217eb367ae0cfe94cb9960605.jpg",
+      "sha256": "7638020f361b67ef0c67aaca388f81af62c30b2217eb367ae0cfe94cb9960605",
+      "bytes": 25811,
+      "width": 335,
+      "height": 410,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/skill-10.png"
+      ]
+    },
+    {
+      "index": 15,
+      "role": "furioso-buff",
+      "description": "Furioso 增益小图标：手掌与心跳线（142×105）",
+      "original": "assets/roland-v100/originals/2967de841e074099a32896494128a2636fdb06fff492ba7fb2e6ec09b3e0ca8c.jpg",
+      "sha256": "2967de841e074099a32896494128a2636fdb06fff492ba7fb2e6ec09b3e0ca8c",
+      "bytes": 3201,
+      "width": 142,
+      "height": 105,
+      "inputFormat": "JPEG",
+      "derived": [
+        "assets/characters/roland/furioso-buff.png",
+        "assets/roland-v100/furioso-buff.png"
+      ]
+    }
+  ]
+}

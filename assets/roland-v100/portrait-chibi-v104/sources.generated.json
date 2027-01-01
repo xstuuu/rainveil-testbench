@@ -1,0 +1,39 @@
+{
+  "version": "v1.0.4",
+  "technique": "black matte recovery T20 with unpremultiplied AA edges; border-connected plus large enclosed background holes removed",
+  "files": [
+    {
+      "role": "portrait_full",
+      "sourceSha256": "5cffcf2c559975b1e41c912c874f30dd82b087f7412da13ac0837585c34920c5",
+      "source": "public/assets/roland-v100/portrait-chibi-v104/originals/5cffcf2c559975b1e41c912c874f30dd82b087f7412da13ac0837585c34920c5.jpg",
+      "width": 941,
+      "height": 1672,
+      "fully_transparent_pixels": 1167700,
+      "outputs": [
+        "public/assets/characters/roland/illustration.webp"
+      ]
+    },
+    {
+      "role": "chibi",
+      "sourceSha256": "ff7d594f00ff67c92c63818cbe4a40a8f4e757e9a884c45a8fb9cb9bc4be539f",
+      "source": "public/assets/roland-v100/portrait-chibi-v104/originals/ff7d594f00ff67c92c63818cbe4a40a8f4e757e9a884c45a8fb9cb9bc4be539f.jpg",
+      "width": 887,
+      "height": 1774,
+      "fully_transparent_pixels": 1069292,
+      "outputs": [
+        "public/assets/characters/roland/chibi.png"
+      ]
+    },
+    {
+      "role": "portrait_bust",
+      "sourceSha256": "e6504273085dfa8811ad5099063578dff8a42eb8a7737c062c6a01eab0c6cf8d",
+      "source": "public/assets/roland-v100/portrait-chibi-v104/originals/e6504273085dfa8811ad5099063578dff8a42eb8a7737c062c6a01eab0c6cf8d.jpg",
+      "width": 519,
+      "height": 855,
+      "fully_transparent_pixels": 235238,
+      "outputs": [
+        "public/assets/characters/roland/portrait.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "v1.0.3",
+  "removal": "border-connected near-white backdrop, min channel>=235, spread<=14; interior whites preserved",
+  "files": [
+    {
+      "role": "portrait",
+      "sourceSha256": "448c187b112a546f5804e45c99f2b7948b2c153385d877a2f4276dc44062d39a",
+      "source": "public/assets/roland-v100/portrait-chibi-v103/originals/448c187b112a546f5804e45c99f2b7948b2c153385d877a2f4276dc44062d39a.jpg",
+      "width": 941,
+      "height": 1672,
+      "removedBorderWhitePixels": 1198843,
+      "outputs": [
+        "public/assets/characters/roland/portrait.png",
+        "public/assets/characters/roland/illustration.webp"
+      ]
+    },
+    {
+      "role": "chibi",
+      "sourceSha256": "4bce4b204aa6091309c497b4176b237b7400abe6c9a1698d6bac025b1bea38b2",
+      "source": "public/assets/roland-v100/portrait-chibi-v103/originals/4bce4b204aa6091309c497b4176b237b7400abe6c9a1698d6bac025b1bea38b2.jpg",
+      "width": 887,
+      "height": 1774,
+      "removedBorderWhitePixels": 1094520,
+      "outputs": [
+        "public/assets/characters/roland/chibi.png"
+      ]
+    }
+  ]
+}
